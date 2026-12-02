@@ -68,7 +68,7 @@
   "devDependencies": {
     "@langchain/core": "1.5.1",
     "@types/node": "22.20.5",
-    "langchain": "1.5.19",
+    "langchain": "1.6.8",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
     "zod": "4.6.7"
